@@ -8,14 +8,14 @@ Por ende, se aplicaran técnicas de web scraping mediante el lenguaje de program
 
 ## Miembros del equipo
 
-La actividad ha sido realizada de por **Ignacio ** & **Alba Rollano**.
+La actividad ha sido realizada de por **Ignacio** & **Alba Rollano**.
 
 ## Ficheros del código fuente
 
-* **src/main.py**: punto de entrada al programa. Inicia el proceso de scraping.
-* **src/scraper.py**: contiene la implementación de la clase _AccidentsScraper_ cuyos métodos generan el conjunto de datos a partir de la base de datos online [PlaneCrashInfo](http://www.planecrashinfo.com/database.htm).
+* **src/scraper.py**: contiene la implementación de web scrapping cuyos métodos generan el conjunto de datos.
 
 ## Recursos
 
 1. Lawson, R. (2015). _Web Scraping with Python_. Packt Publishing Ltd. Chapter 2. Scraping the Data.
-2. Mitchel, R. (2015). _Web Scraping with Python: Collecting Data from the Modern Web_. O'Reilly Media, Inc. Chapter 1. Your First Web Scraper.
+2. Masip,D. (2010). _El lenguaje Python_. Editorial UOC
+3. Subirats,L., Calvo,M. (2019). _Web Scraping_. Editorial UOC

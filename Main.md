@@ -8,7 +8,7 @@ Por ende, se aplicaran técnicas de web scraping mediante el lenguaje de program
 
 ## Miembros del equipo
 
-La actividad ha sido realizada de por **Ignacio** & **Alba Rollano**.
+La actividad ha sido realizada de por **Ignacio Fernández** & **Alba Rollano**.
 
 ## Ficheros del código fuente
 

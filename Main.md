@@ -12,7 +12,8 @@ La actividad ha sido realizada de por **Ignacio** & **Alba Rollano**.
 
 ## Ficheros del código fuente
 
-* **src/scraper.py**: contiene la implementación de web scrapping cuyos métodos generan el conjunto de datos.
+* **.py**: contiene la implementación de web scrapping cuyos métodos generan el conjunto de datos.
+* **.csv**: contiene la base de datos.
 
 ## Recursos
 

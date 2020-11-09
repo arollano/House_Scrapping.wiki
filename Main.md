@@ -4,7 +4,7 @@
 
 Esta práctica como parte de la asignatura _Tipología y ciclo de vida de los datos_, del Máster en Ciencia de Datos de la Universitat Oberta de Catalunya, tiene un objetivo académico, de familiarización con web scrapping. 
 
-Por ende, se aplicaran técnicas de web scraping mediante el lenguaje de programación Python para extraer así datos de los pisos en venta disponibles en la web [pisos.com](https://www.pisos.com/) y generar un dataset asociado.
+Por ende, se aplicaran técnicas de web scraping mediante el lenguaje de programación Python para extraer así datos de los pisos en venta disponibles en la web [pisos.com](https://www.pisos.com/) y generar un dataset asociado. Toda la información sobre el dataset puede encontrarse en el documento pdf del repositorio.
 
 ## Miembros del equipo
 
@@ -28,7 +28,7 @@ Las respuestas a las preguntas planteadas se encuentran en el archivo **Práctic
 2. Masip,D. (2010). _El lenguaje Python_. Editorial UOC
 3. Subirats,L., Calvo,M. (2019). _Web Scraping_. Editorial UOC
 
-## Doi
+## Doi & Dataset
 
 El resulto del scrapping genera un dataset que se encuentra subido a Zenodo con el siguiente DOI: 10.5281/zenodo.4263693. 
 

@@ -20,7 +20,7 @@ Para ejecutar el código, es necesario ejecutar el archivo main.py. Se recomiend
 
 `nohup python main.py &`
 
-Las respuestas a las preguntas planteadas se encuentran en el archivo **Práctica 1 - Web Scrapping.ipynb**.
+Las respuestas a las preguntas planteadas se encuentran en el archivo **Práctica 1 - Web Scrapping.pdf** que se encuentra en el directorio principal del repositorio.
 
 ## Recursos
 

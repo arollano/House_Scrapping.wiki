@@ -14,7 +14,7 @@ La actividad ha sido realizada de por **Ignacio Fernández** & **Alba Rollano**.
 
 * **aux.py**: contiene las funciones que permiten la implementación de web scrapping.
 * **main.py**: archivo principal que importa aux.py, iniciando la ejecución del scrapping.
-* **.csv**: contiene la base de datos.
+* **.csv**: contiene un ejemplo de la base de datos. El fichero final se encuentra subido en Zenodo.
 
 Para ejecutar el código, es necesario ejecutar el archivo main.py. Se recomienda ejecutarlo en segundo plano, ya que escanea un torno a 1400 ciudades dentro de la web y el procesado le cuesta algunas horas:
 

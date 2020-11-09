@@ -16,8 +16,21 @@ La actividad ha sido realizada de por **Ignacio Fernández** & **Alba Rollano**.
 * **main.py**: archivo principal que importa aux.py, iniciando la ejecución del scrapping.
 * **.csv**: contiene la base de datos.
 
+Para ejecutar el código, es necesario ejecutar el archivo main.py. Se recomienda ejecutarlo en segundo plano, ya que escanea un torno a 1400 ciudades dentro de la web y el procesado le cuesta algunas horas:
+
+`nohup python main.py &`
+
+Las respuestas a las preguntas planteadas se encuentran en el archivo Práctica 1 - Web Scrapping.ipynb.
+
 ## Recursos
 
 1. Lawson, R. (2015). _Web Scraping with Python_. Packt Publishing Ltd. Chapter 2. Scraping the Data.
 2. Masip,D. (2010). _El lenguaje Python_. Editorial UOC
 3. Subirats,L., Calvo,M. (2019). _Web Scraping_. Editorial UOC
+
+## Doi
+
+El resulto del scrapping genera un dataset que se encuentra subido a Zenodo con el siguiente DOI: 10.5281/zenodo.4263693. 
+
+El enlace al dataset es el siguiente:
+https://zenodo.org/record/4263693#.X6len8hKiUm
